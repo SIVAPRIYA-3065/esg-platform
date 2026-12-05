@@ -8,6 +8,8 @@ from langgraph.checkpoint.sqlite import SqliteSaver
 sys.path.insert(0, "backend")
 from verify_calc import check_electricity, scope2_location
 from more_agents import rag, compliance, report_generation
+from web_agents import planner as plan_agent, research, web_search, web_scraping
+from web_agents import planner as plan_agent, research, web_search, web_scraping
 
 class State(TypedDict, total=False):
     run_id: str
@@ -17,6 +19,16 @@ class State(TypedDict, total=False):
     answers: str
     findings: list
     report: str
+    objective: str
+    plan: dict
+    queries: list
+    search_results: list
+    web_evidence: str
+    objective: str
+    plan: dict
+    queries: list
+    search_results: list
+    web_evidence: str
 
 FAIL = set()
 
@@ -46,10 +58,10 @@ def calculation(s):
 
 # name: (function or None, inputs, outputs, tools)
 REGISTRY = {
-    "planner": (None, [], [], []),
-    "research": (None, [], [], []),
-    "web_search": (None, [], [], []),
-    "web_scraping": (None, [], [], []),
+    "planner": (plan_agent, ["run_id"], ["objective", "plan"], ["llm"]),
+    "research": (research, ["plan"], ["queries"], ["query_builder"]),
+    "web_search": (web_search, ["queries"], ["search_results"], ["ddgs"]),
+    "web_scraping": (web_scraping, ["search_results"], ["web_evidence"], ["robots_txt", "rate_limit", "pagination"]),
     "document_extraction": (extraction, ["run_id"], ["records"], ["openpyxl", "python-docx", "tesseract"]),
     "esg_mapping": (mapping, ["records"], ["records"], ["bge-small", "logistic_regression"]),
     "rag": (rag, ["run_id"], ["answers"], ["hybrid_retrieval", "llm"]),
@@ -80,7 +92,7 @@ def node(name, fn, inputs):
                 if name in FAIL:
                     raise RuntimeError("forced failure for testing")
                 result = fn(state); used = result.pop("_tokens", 0)
-                log(state["run_id"], name, "ok", attempt, start, tokens=used)
+                log(state["run_id"], name, result.pop("_status", "ok"), attempt, start, tokens=used)
                 return result
             except Exception as e:
                 log(state["run_id"], name, "failed", attempt, start, str(e))
@@ -121,4 +133,6 @@ if __name__ == "__main__":
         orchestrate(fail=[args[1]])
     else:
         orchestrate()
+
+
 
