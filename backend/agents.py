@@ -7,12 +7,16 @@ from langgraph.checkpoint.sqlite import SqliteSaver
 
 sys.path.insert(0, "backend")
 from verify_calc import check_electricity, scope2_location
+from more_agents import rag, compliance, report_generation
 
 class State(TypedDict, total=False):
     run_id: str
     records: str
     checks: list
     calculations: list
+    answers: str
+    findings: list
+    report: str
 
 FAIL = set()
 
@@ -48,16 +52,16 @@ REGISTRY = {
     "web_scraping": (None, [], [], []),
     "document_extraction": (extraction, ["run_id"], ["records"], ["openpyxl", "python-docx", "tesseract"]),
     "esg_mapping": (mapping, ["records"], ["records"], ["bge-small", "logistic_regression"]),
-    "rag": (None, [], [], []),
+    "rag": (rag, ["run_id"], ["answers"], ["hybrid_retrieval", "llm"]),
     "verification": (verification, ["records"], ["checks"], ["unit_conversion"]),
     "calculation": (calculation, ["checks"], ["calculations"], ["cea_factor"]),
-    "compliance": (None, [], [], []),
-    "report_generation": (None, [], [], []),
+    "compliance": (compliance, ["answers"], ["findings"], ["rules"]),
+    "report_generation": (report_generation, ["findings", "calculations"], ["report"], ["markdown"]),
 }
 
-def log(run_id, agent, status, attempt, start, error=""):
+def log(run_id, agent, status, attempt, start, error="", tokens=0):
     event = dict(run_id=run_id, task_id=uuid.uuid4().hex[:8], agent=agent, status=status, attempt=attempt,
-                 latency_ms=round((time.time() - start) * 1000), tokens=0, cost=0, error=error, time=time.time())
+                 latency_ms=round((time.time() - start) * 1000), tokens=tokens, cost=0, error=error, time=time.time())
     with open(f"data/runs/{run_id}/events.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps(event) + "\n")
     print(f"{agent:22} {status:16} attempt {attempt} {error}")
@@ -75,8 +79,8 @@ def node(name, fn, inputs):
                     raise ValueError(f"missing inputs {missing}")
                 if name in FAIL:
                     raise RuntimeError("forced failure for testing")
-                result = fn(state)
-                log(state["run_id"], name, "ok", attempt, start)
+                result = fn(state); used = result.pop("_tokens", 0)
+                log(state["run_id"], name, "ok", attempt, start, tokens=used)
                 return result
             except Exception as e:
                 log(state["run_id"], name, "failed", attempt, start, str(e))
@@ -117,3 +121,4 @@ if __name__ == "__main__":
         orchestrate(fail=[args[1]])
     else:
         orchestrate()
+
