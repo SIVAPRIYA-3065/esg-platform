@@ -17,9 +17,11 @@ def run_agents(args, company):
     st.code(done.stdout + done.stderr[-1000:])
 
 with st.sidebar:
+    password = os.getenv("APP_PASSWORD", "")
+    unlocked = not password or st.text_input("Password to run or approve", type="password") == password
     upload = st.file_uploader("Upload a company report (PDF)", type="pdf")
     name = st.text_input("Company short name for the upload")
-    if upload and name and st.button("Save document"):
+    if upload and name and st.button("Save document", disabled=not unlocked):
         folder = RAW / re.sub(r"[^a-z0-9_]", "", name.lower())
         folder.mkdir(parents=True, exist_ok=True)
         if any(folder.glob("*.pdf")):
@@ -29,11 +31,11 @@ with st.sidebar:
             st.success("Saved")
     company = st.selectbox("Company", sorted((p.name for p in RAW.iterdir() if p.is_dir()), reverse=True))
     fail = st.checkbox("Force verification to fail (recovery demo)")
-    if st.button("Run workflow (uses LLM tokens)"):
+    if st.button("Run workflow (uses LLM tokens)", disabled=not unlocked):
         run_agents(["--fail", "verification"] if fail else [], company)
     runs = sorted((p for p in RUNS.iterdir() if p.is_dir()), key=lambda p: p.stat().st_mtime, reverse=True)
     run = st.selectbox("Run", [p.name for p in runs])
-    if run and st.button("Resume this run"):
+    if run and st.button("Resume this run", disabled=not unlocked):
         run_agents(["--resume", run], company)
 
 if not run:
@@ -64,7 +66,7 @@ with answers:
         st.info(r.quote or "No evidence found")
         unit = st.text_input("Unit", r.unit, key=f"unit_{run}_{i}")
         yes, no = st.columns(2)
-        choice = "approved" if yes.button("Approve", disabled=r.status != "drafted") else "rejected" if no.button("Reject") else None
+        choice = "approved" if yes.button("Approve", disabled=not unlocked or r.status != "drafted") else "rejected" if no.button("Reject", disabled=not unlocked) else None
         if choice:
             if unit != r.unit:
                 df.loc[i, "original_unit"] = r.unit

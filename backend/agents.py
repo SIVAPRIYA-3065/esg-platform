@@ -120,7 +120,7 @@ def orchestrate(run_id=None, resume=False, fail=()):
         config = {"configurable": {"thread_id": run_id}}
         try:
             final = build(saver).invoke(None if resume else {"run_id": run_id}, config)
-            print("Run", run_id, "finished (some agents not implemented)")
+            print("Run", run_id, "finished")
             print(json.dumps(final.get("calculations"), indent=1))
         except Exception:
             print(f"Run {run_id} stopped. Resume with: python backend\\agents.py --resume {run_id}")
@@ -133,6 +133,7 @@ if __name__ == "__main__":
         orchestrate(fail=[args[1]])
     else:
         orchestrate()
+
 
 
 
