@@ -1,0 +1,301 @@
+id,topic,question
+1,1,What was the total Scope 1 emissions in FY 2025-26?
+2,1,"For 2025-26, please report the direct greenhouse gas output."
+3,2,What was the total Scope 2 emissions in FY 2025-26?
+4,2,"For 2025-26, please report the emissions from bought energy."
+5,3,What was the total Scope 3 emissions in FY 2025-26?
+6,3,"For 2025-26, please report the value chain emissions."
+7,4,What was the Scope 1 and 2 intensity per rupee of turnover in FY 2025-26?
+8,4,"For 2025-26, please report the direct and energy emissions per rupee earned."
+9,5,What was the Scope 1 and 2 intensity per physical output in FY 2025-26?
+10,5,"For 2025-26, please report the carbon per unit of product."
+11,6,What was the renewable electricity consumption in FY 2025-26?
+12,6,"For 2025-26, please report the green power used."
+13,7,What was the renewable fuel consumption in FY 2025-26?
+14,7,"For 2025-26, please report the non-fossil fuel energy used."
+15,8,What was the total renewable energy consumed in FY 2025-26?
+16,8,"For 2025-26, please report the all energy from renewable sources."
+17,9,What was the non-renewable electricity consumption in FY 2025-26?
+18,9,"For 2025-26, please report the conventional power used."
+19,10,What was the non-renewable fuel consumption in FY 2025-26?
+20,10,"For 2025-26, please report the fossil fuel energy used."
+21,11,What was the total non-renewable energy consumed in FY 2025-26?
+22,11,"For 2025-26, please report the all energy from non-renewable sources."
+23,12,What was the total energy consumed in FY 2025-26?
+24,12,"For 2025-26, please report the overall energy use."
+25,13,What was the energy intensity per rupee of turnover in FY 2025-26?
+26,13,"For 2025-26, please report the energy used per rupee earned."
+27,14,What was the surface water withdrawal in FY 2025-26?
+28,14,"For 2025-26, please report the water taken from rivers and lakes."
+29,15,What was the groundwater withdrawal in FY 2025-26?
+30,15,"For 2025-26, please report the water pumped from underground."
+31,16,What was the third party water withdrawal in FY 2025-26?
+32,16,"For 2025-26, please report the water bought from outside suppliers."
+33,17,What was the seawater or desalinated water withdrawal in FY 2025-26?
+34,17,"For 2025-26, please report the water sourced from the sea."
+35,18,What was the total water withdrawal in FY 2025-26?
+36,18,"For 2025-26, please report the all water taken in."
+37,19,What was the total water consumption in FY 2025-26?
+38,19,"For 2025-26, please report the water used up."
+39,20,What was the water intensity per rupee of turnover in FY 2025-26?
+40,20,"For 2025-26, please report the water used per rupee earned."
+41,21,What was the total water discharged in FY 2025-26?
+42,21,"For 2025-26, please report the water released after use."
+43,22,What was the NOx emissions in FY 2025-26?
+44,22,"For 2025-26, please report the nitrogen oxide releases."
+45,23,What was the SOx emissions in FY 2025-26?
+46,23,"For 2025-26, please report the sulphur oxide releases."
+47,24,What was the particulate matter emissions in FY 2025-26?
+48,24,"For 2025-26, please report the dust released to air."
+49,25,What was the plastic waste generated in FY 2025-26?
+50,25,"For 2025-26, please report the discarded plastic quantity."
+51,26,What was the e-waste generated in FY 2025-26?
+52,26,"For 2025-26, please report the discarded electronics quantity."
+53,27,What was the bio-medical waste generated in FY 2025-26?
+54,27,"For 2025-26, please report the medical refuse quantity."
+55,28,What was the construction and demolition waste in FY 2025-26?
+56,28,"For 2025-26, please report the building rubble quantity."
+57,29,What was the battery waste generated in FY 2025-26?
+58,29,"For 2025-26, please report the discarded battery quantity."
+59,30,What was the other hazardous waste in FY 2025-26?
+60,30,"For 2025-26, please report the remaining dangerous waste."
+61,31,What was the total waste generated in FY 2025-26?
+62,31,"For 2025-26, please report the overall refuse produced."
+63,32,What was the waste recycled in FY 2025-26?
+64,32,"For 2025-26, please report the refuse sent for recycling."
+65,33,What was the waste re-used in FY 2025-26?
+66,33,"For 2025-26, please report the refuse put back into use."
+67,34,What was the waste incinerated in FY 2025-26?
+68,34,"For 2025-26, please report the refuse burnt."
+69,35,What was the waste landfilled in FY 2025-26?
+70,35,"For 2025-26, please report the refuse buried in landfill."
+71,36,What was the number of permanent employees in FY 2025-26?
+72,36,"For 2025-26, please report the staff on permanent rolls."
+73,37,What was the number of female permanent employees in FY 2025-26?
+74,37,"For 2025-26, please report the women on permanent staff."
+75,38,What was the number of permanent workers in FY 2025-26?
+76,38,"For 2025-26, please report the permanent shop floor workforce."
+77,39,What was the total employees in FY 2025-26?
+78,39,"For 2025-26, please report the overall staff headcount."
+79,40,What was the total workers in FY 2025-26?
+80,40,"For 2025-26, please report the overall worker headcount."
+81,41,What was the differently abled employees in FY 2025-26?
+82,41,"For 2025-26, please report the staff with disabilities."
+83,42,What was the women on the Board of Directors in FY 2025-26?
+84,42,"For 2025-26, please report the female directors."
+85,43,What was the women in Key Management Personnel in FY 2025-26?
+86,43,"For 2025-26, please report the female senior managers."
+87,44,What was the permanent employee turnover rate in FY 2025-26?
+88,44,"For 2025-26, please report the staff attrition percentage."
+89,45,What was the employee lost time injury frequency rate in FY 2025-26?
+90,45,"For 2025-26, please report the LTIFR for staff."
+91,46,What was the worker lost time injury frequency rate in FY 2025-26?
+92,46,"For 2025-26, please report the LTIFR for workers."
+93,47,What was the employee fatalities in FY 2025-26?
+94,47,"For 2025-26, please report the staff deaths at work."
+95,48,What was the worker fatalities in FY 2025-26?
+96,48,"For 2025-26, please report the worker deaths at work."
+97,49,What was the employee recordable work injuries in FY 2025-26?
+98,49,"For 2025-26, please report the recorded staff injuries."
+99,50,What was the worker recordable work injuries in FY 2025-26?
+100,50,"For 2025-26, please report the recorded worker injuries."
+101,51,What was the health and safety complaints filed in FY 2025-26?
+102,51,"For 2025-26, please report the safety grievances raised."
+103,52,What was the working conditions complaints filed in FY 2025-26?
+104,52,"For 2025-26, please report the grievances on work conditions."
+105,53,What was the sexual harassment complaints filed in FY 2025-26?
+106,53,"For 2025-26, please report the POSH cases reported."
+107,54,What was the discrimination complaints in FY 2025-26?
+108,54,"For 2025-26, please report the workplace bias grievances."
+109,55,What was the child labour complaints in FY 2025-26?
+110,55,"For 2025-26, please report the grievances about underage work."
+111,56,What was the employees trained on human rights in FY 2025-26?
+112,56,"For 2025-26, please report the staff given rights training."
+113,57,What was the well-being spending as a percentage of revenue in FY 2025-26?
+114,57,"For 2025-26, please report the welfare cost share of income."
+115,58,What was the gross wages paid to females as a percentage in FY 2025-26?
+116,58,"For 2025-26, please report the share of pay going to women."
+117,59,What was the shareholder complaints filed in FY 2025-26?
+118,59,"For 2025-26, please report the grievances from shareholders."
+119,60,What was the customer complaints filed in FY 2025-26?
+120,60,"For 2025-26, please report the grievances from buyers."
+121,61,What was the data breaches in FY 2025-26?
+122,61,"For 2025-26, please report the information security leaks."
+123,62,What was the product recalls in FY 2025-26?
+124,62,"For 2025-26, please report the products withdrawn for safety."
+125,63,What was the fines or penalties paid in FY 2025-26?
+126,63,"For 2025-26, please report the monetary sanctions."
+127,64,What was the bribery disciplinary actions in FY 2025-26?
+128,64,"For 2025-26, please report the action taken for corruption."
+129,65,What was the conflict of interest complaints about directors in FY 2025-26?
+130,65,"For 2025-26, please report the director interest grievances."
+131,66,What was the days of accounts payable in FY 2025-26?
+132,66,"For 2025-26, please report the time taken to pay suppliers."
+133,67,What was the purchases from trading houses percentage in FY 2025-26?
+134,67,"For 2025-26, please report the share bought through traders."
+135,68,What was the sales to dealers and distributors percentage in FY 2025-26?
+136,68,"For 2025-26, please report the share sold through dealers."
+137,69,What was the inputs sourced from MSMEs in FY 2025-26?
+138,69,"For 2025-26, please report the purchases from small producers."
+139,70,What was the inputs sourced from within India in FY 2025-26?
+140,70,"For 2025-26, please report the domestic purchasing share."
+141,71,What was the sustainably sourced inputs percentage in FY 2025-26?
+142,71,"For 2025-26, please report the responsible procurement share."
+143,72,What was the recycled input material percentage in FY 2025-26?
+144,72,"For 2025-26, please report the share of reused raw material."
+145,73,What was the R&D investment in environmental and social technology in FY 2025-26?
+146,73,"For 2025-26, please report the green research spending share."
+147,74,What was the trade association affiliations in FY 2025-26?
+148,74,"For 2025-26, please report the industry body memberships."
+149,75,What was the value chain partners assessed for environment in FY 2025-26?
+150,75,"For 2025-26, please report the suppliers checked for environmental impact."
+151,1,What was the total Scope 1 emissions in FY 2024-25?
+152,1,"For 2024-25, please report the direct greenhouse gas output."
+153,2,What was the total Scope 2 emissions in FY 2024-25?
+154,2,"For 2024-25, please report the emissions from bought energy."
+155,3,What was the total Scope 3 emissions in FY 2024-25?
+156,3,"For 2024-25, please report the value chain emissions."
+157,4,What was the Scope 1 and 2 intensity per rupee of turnover in FY 2024-25?
+158,4,"For 2024-25, please report the direct and energy emissions per rupee earned."
+159,5,What was the Scope 1 and 2 intensity per physical output in FY 2024-25?
+160,5,"For 2024-25, please report the carbon per unit of product."
+161,6,What was the renewable electricity consumption in FY 2024-25?
+162,6,"For 2024-25, please report the green power used."
+163,7,What was the renewable fuel consumption in FY 2024-25?
+164,7,"For 2024-25, please report the non-fossil fuel energy used."
+165,8,What was the total renewable energy consumed in FY 2024-25?
+166,8,"For 2024-25, please report the all energy from renewable sources."
+167,9,What was the non-renewable electricity consumption in FY 2024-25?
+168,9,"For 2024-25, please report the conventional power used."
+169,10,What was the non-renewable fuel consumption in FY 2024-25?
+170,10,"For 2024-25, please report the fossil fuel energy used."
+171,11,What was the total non-renewable energy consumed in FY 2024-25?
+172,11,"For 2024-25, please report the all energy from non-renewable sources."
+173,12,What was the total energy consumed in FY 2024-25?
+174,12,"For 2024-25, please report the overall energy use."
+175,13,What was the energy intensity per rupee of turnover in FY 2024-25?
+176,13,"For 2024-25, please report the energy used per rupee earned."
+177,14,What was the surface water withdrawal in FY 2024-25?
+178,14,"For 2024-25, please report the water taken from rivers and lakes."
+179,15,What was the groundwater withdrawal in FY 2024-25?
+180,15,"For 2024-25, please report the water pumped from underground."
+181,16,What was the third party water withdrawal in FY 2024-25?
+182,16,"For 2024-25, please report the water bought from outside suppliers."
+183,17,What was the seawater or desalinated water withdrawal in FY 2024-25?
+184,17,"For 2024-25, please report the water sourced from the sea."
+185,18,What was the total water withdrawal in FY 2024-25?
+186,18,"For 2024-25, please report the all water taken in."
+187,19,What was the total water consumption in FY 2024-25?
+188,19,"For 2024-25, please report the water used up."
+189,20,What was the water intensity per rupee of turnover in FY 2024-25?
+190,20,"For 2024-25, please report the water used per rupee earned."
+191,21,What was the total water discharged in FY 2024-25?
+192,21,"For 2024-25, please report the water released after use."
+193,22,What was the NOx emissions in FY 2024-25?
+194,22,"For 2024-25, please report the nitrogen oxide releases."
+195,23,What was the SOx emissions in FY 2024-25?
+196,23,"For 2024-25, please report the sulphur oxide releases."
+197,24,What was the particulate matter emissions in FY 2024-25?
+198,24,"For 2024-25, please report the dust released to air."
+199,25,What was the plastic waste generated in FY 2024-25?
+200,25,"For 2024-25, please report the discarded plastic quantity."
+201,26,What was the e-waste generated in FY 2024-25?
+202,26,"For 2024-25, please report the discarded electronics quantity."
+203,27,What was the bio-medical waste generated in FY 2024-25?
+204,27,"For 2024-25, please report the medical refuse quantity."
+205,28,What was the construction and demolition waste in FY 2024-25?
+206,28,"For 2024-25, please report the building rubble quantity."
+207,29,What was the battery waste generated in FY 2024-25?
+208,29,"For 2024-25, please report the discarded battery quantity."
+209,30,What was the other hazardous waste in FY 2024-25?
+210,30,"For 2024-25, please report the remaining dangerous waste."
+211,31,What was the total waste generated in FY 2024-25?
+212,31,"For 2024-25, please report the overall refuse produced."
+213,32,What was the waste recycled in FY 2024-25?
+214,32,"For 2024-25, please report the refuse sent for recycling."
+215,33,What was the waste re-used in FY 2024-25?
+216,33,"For 2024-25, please report the refuse put back into use."
+217,34,What was the waste incinerated in FY 2024-25?
+218,34,"For 2024-25, please report the refuse burnt."
+219,35,What was the waste landfilled in FY 2024-25?
+220,35,"For 2024-25, please report the refuse buried in landfill."
+221,36,What was the number of permanent employees in FY 2024-25?
+222,36,"For 2024-25, please report the staff on permanent rolls."
+223,37,What was the number of female permanent employees in FY 2024-25?
+224,37,"For 2024-25, please report the women on permanent staff."
+225,38,What was the number of permanent workers in FY 2024-25?
+226,38,"For 2024-25, please report the permanent shop floor workforce."
+227,39,What was the total employees in FY 2024-25?
+228,39,"For 2024-25, please report the overall staff headcount."
+229,40,What was the total workers in FY 2024-25?
+230,40,"For 2024-25, please report the overall worker headcount."
+231,41,What was the differently abled employees in FY 2024-25?
+232,41,"For 2024-25, please report the staff with disabilities."
+233,42,What was the women on the Board of Directors in FY 2024-25?
+234,42,"For 2024-25, please report the female directors."
+235,43,What was the women in Key Management Personnel in FY 2024-25?
+236,43,"For 2024-25, please report the female senior managers."
+237,44,What was the permanent employee turnover rate in FY 2024-25?
+238,44,"For 2024-25, please report the staff attrition percentage."
+239,45,What was the employee lost time injury frequency rate in FY 2024-25?
+240,45,"For 2024-25, please report the LTIFR for staff."
+241,46,What was the worker lost time injury frequency rate in FY 2024-25?
+242,46,"For 2024-25, please report the LTIFR for workers."
+243,47,What was the employee fatalities in FY 2024-25?
+244,47,"For 2024-25, please report the staff deaths at work."
+245,48,What was the worker fatalities in FY 2024-25?
+246,48,"For 2024-25, please report the worker deaths at work."
+247,49,What was the employee recordable work injuries in FY 2024-25?
+248,49,"For 2024-25, please report the recorded staff injuries."
+249,50,What was the worker recordable work injuries in FY 2024-25?
+250,50,"For 2024-25, please report the recorded worker injuries."
+251,51,What was the health and safety complaints filed in FY 2024-25?
+252,51,"For 2024-25, please report the safety grievances raised."
+253,52,What was the working conditions complaints filed in FY 2024-25?
+254,52,"For 2024-25, please report the grievances on work conditions."
+255,53,What was the sexual harassment complaints filed in FY 2024-25?
+256,53,"For 2024-25, please report the POSH cases reported."
+257,54,What was the discrimination complaints in FY 2024-25?
+258,54,"For 2024-25, please report the workplace bias grievances."
+259,55,What was the child labour complaints in FY 2024-25?
+260,55,"For 2024-25, please report the grievances about underage work."
+261,56,What was the employees trained on human rights in FY 2024-25?
+262,56,"For 2024-25, please report the staff given rights training."
+263,57,What was the well-being spending as a percentage of revenue in FY 2024-25?
+264,57,"For 2024-25, please report the welfare cost share of income."
+265,58,What was the gross wages paid to females as a percentage in FY 2024-25?
+266,58,"For 2024-25, please report the share of pay going to women."
+267,59,What was the shareholder complaints filed in FY 2024-25?
+268,59,"For 2024-25, please report the grievances from shareholders."
+269,60,What was the customer complaints filed in FY 2024-25?
+270,60,"For 2024-25, please report the grievances from buyers."
+271,61,What was the data breaches in FY 2024-25?
+272,61,"For 2024-25, please report the information security leaks."
+273,62,What was the product recalls in FY 2024-25?
+274,62,"For 2024-25, please report the products withdrawn for safety."
+275,63,What was the fines or penalties paid in FY 2024-25?
+276,63,"For 2024-25, please report the monetary sanctions."
+277,64,What was the bribery disciplinary actions in FY 2024-25?
+278,64,"For 2024-25, please report the action taken for corruption."
+279,65,What was the conflict of interest complaints about directors in FY 2024-25?
+280,65,"For 2024-25, please report the director interest grievances."
+281,66,What was the days of accounts payable in FY 2024-25?
+282,66,"For 2024-25, please report the time taken to pay suppliers."
+283,67,What was the purchases from trading houses percentage in FY 2024-25?
+284,67,"For 2024-25, please report the share bought through traders."
+285,68,What was the sales to dealers and distributors percentage in FY 2024-25?
+286,68,"For 2024-25, please report the share sold through dealers."
+287,69,What was the inputs sourced from MSMEs in FY 2024-25?
+288,69,"For 2024-25, please report the purchases from small producers."
+289,70,What was the inputs sourced from within India in FY 2024-25?
+290,70,"For 2024-25, please report the domestic purchasing share."
+291,71,What was the sustainably sourced inputs percentage in FY 2024-25?
+292,71,"For 2024-25, please report the responsible procurement share."
+293,72,What was the recycled input material percentage in FY 2024-25?
+294,72,"For 2024-25, please report the share of reused raw material."
+295,73,What was the R&D investment in environmental and social technology in FY 2024-25?
+296,73,"For 2024-25, please report the green research spending share."
+297,74,What was the trade association affiliations in FY 2024-25?
+298,74,"For 2024-25, please report the industry body memberships."
+299,75,What was the value chain partners assessed for environment in FY 2024-25?
+300,75,"For 2024-25, please report the suppliers checked for environmental impact."
