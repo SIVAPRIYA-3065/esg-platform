@@ -1,11 +1,11 @@
-import json, subprocess, sys, time
+import json, os, subprocess, sys, time
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, "backend")
 from compliance import assess
 
 QUESTIONS = "data/ground_truth/questions_starter.csv"
-COMPANY = "ultratech"
+COMPANY = os.getenv("ESG_COMPANY", "ultratech")
 
 def rag(s):
     done = subprocess.run([sys.executable, "backend/rag.py", COMPANY, QUESTIONS], capture_output=True, text=True)
@@ -13,6 +13,7 @@ def rag(s):
         raise RuntimeError(done.stderr.strip()[-300:])
     df = pd.read_csv(f"data/answers_{COMPANY}.csv", encoding="utf-8-sig", dtype=str).fillna("")
     df["source_file"] = next(Path("data/raw", COMPANY).glob("*.pdf")).name
+    df["company"] = COMPANY
     df["approval"] = "pending"
     df["approved_at"] = ""
     out = f"data/runs/{s['run_id']}/answers.csv"
@@ -37,12 +38,13 @@ def write_report(run_id):
     folder = Path(f"data/runs/{run_id}")
     data = json.loads((folder / "report_input.json").read_text())
     df = pd.read_csv(folder / "answers.csv", encoding="utf-8-sig", dtype=str).fillna("")
-    lines = [f"# ESG report, run {run_id}", "", f"## {COMPANY}: approved answers", ""]
+    company = df.company.iloc[0] if "company" in df else COMPANY
+    lines = [f"# ESG report, run {run_id}", "", f"## {company}: approved answers", ""]
     for r in df[df.approval == "approved"].to_dict("records"):
         lines.append(f"- {r['question']} **{r['answer']} {r['unit']}** ({r['source_file']}, PDF page {r['pdf_page']}; approved {r['approved_at']})")
     lines += ["", f"Not approved and therefore left out: {(df.approval != 'approved').sum()}", "", "## Compliance findings", ""]
     lines += [f"- {f['question']} : {f['finding']}" for f in data["findings"]]
-    lines += ["", "## SYNTHETIC TEST DATA (fictional company, not " + COMPANY + ")", "", "Location-based Scope 2, CO2 only:", ""]
+    lines += ["", "## SYNTHETIC TEST DATA (fictional company, not " + company + ")", "", "Location-based Scope 2, CO2 only:", ""]
     for c in data["calculations"]:
         detail = f"{c['tco2']} tCO2 ({c['factor_source']})" if c["status"] == "calculated" else f"blocked: {c['reason']}"
         lines.append(f"- {c['facility']}: {detail}")
@@ -72,3 +74,4 @@ if __name__ == "__main__":
             df.loc[i, "approved_at"] = time.strftime("%Y-%m-%d %H:%M")
         df.to_csv(path, index=False, encoding="utf-8-sig")
     print("Report written to", write_report(run_id))
+
