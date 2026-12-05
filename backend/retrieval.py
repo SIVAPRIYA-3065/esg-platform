@@ -30,6 +30,8 @@ class Retriever:
         self.bm25 = BM25Okapi([tokens(t) for t in texts])
 
     def search(self, question, k=5):
+        glossary = __import__('json').loads(Path('backend/glossary.json').read_text())
+        question = question + ' ' + ' '.join(v for key, v in glossary.items() if key in question.lower())
         q = np.array(list(self.model.query_embed(question))[0])
         semantic = self.vectors @ (q / np.linalg.norm(q))
         keyword = self.bm25.get_scores(tokens(question))
@@ -48,3 +50,4 @@ if __name__ == "__main__":
         print("\nQ:", question)
         for c in retriever.search(question, 3):
             print("  page", c["pdf_page"], "|", c["text"][:90])
+

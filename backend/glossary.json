@@ -1,0 +1,6 @@
+{"power": "electricity consumption",
+ "green": "renewable sources",
+ "conventional": "non-renewable sources",
+ "carbon": "greenhouse gas emissions CO2",
+ "unit of product": "intensity physical output tonne",
+ "per rupee earned": "intensity per rupee of turnover"}
