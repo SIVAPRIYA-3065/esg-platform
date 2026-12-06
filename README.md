@@ -84,7 +84,15 @@ The extraction and unit rules were written while looking at UltraTech, so those 
 
 ## Stress tests
 
-TODO: record what you actually run (large PDF, corrupted file, duplicate upload, LLM failure, forced agent failure and resume).
+| Test | Result | Limit |
+|---|---|---|
+| Corrupted .xlsx | openpyxl raised BadZipFile | Library behaviour only; the workflow's handling of a corrupted upload is not tested |
+| 100,000-row .xlsx | 100,000 rows read in 7.4 s | Reading only; extraction, mapping and answering not run at this size |
+| 3 PDFs, 114 pages | opened in 0.1 s | Not a very large PDF |
+| Duplicate PDF | identical SHA-256 hash | Detection is possible; the app does not yet reject duplicates |
+| Forced agent failure | verification failed 3 times, run stopped; resume continued from checkpoint without repeating earlier agents | Run on the synthetic electricity data |
+| Free Render instance | ran out of memory during a workflow (512 MB) | Cloud shows a saved sample run |
+| LLM rate limit | batch runs retry on HTTP 429/5xx with backoff | A real limit was not forced |
 
 ## Known limitations
 

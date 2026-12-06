@@ -1,0 +1,17 @@
+[
+ {
+  "test": "corrupted xlsx",
+  "outcome": "handled",
+  "detail": "BadZipFile"
+ },
+ {
+  "test": "100,000-row xlsx",
+  "outcome": "ok",
+  "detail": "100000 rows read in 7.4s"
+ },
+ {
+  "test": "all 3 PDFs opened",
+  "outcome": "ok",
+  "detail": "114 pages in 0.1s"
+ }
+]
