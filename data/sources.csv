@@ -1,0 +1,5 @@
+company,file,url,download_date,financial_year,boundary
+ultratech,data/raw/ultratech/ultratech_brsr_fy2025-26.pdf,https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_24072026121558_BRSR_2026_SE_Intimation.pdf,2026-12-05,2025-26,consolidated unless stated
+ambuja,data/raw/ambuja/ambuja_brsr_fy2025-26.pdf,https://www.bseindia.com/XBRLFILES/BRSRPDFUploadDocument/BRSR_500425_30052026183323.pdf,2026-12-05,2025-26,standalone incl. merged Sanghi and Penna
+shree,data/raw/shree/shree_brsr_fy2025-26.pdf,https://www.bseindia.com/xml-data/corpfiling/AttachHis/8c00ccd4-6efe-44e2-89f1-eb9f9e95e31c.pdf,2026-12-05,2025-26,not checked
+cea_grid_factor,not stored,https://cea.nic.in/api/cdm-report-version/view-pdf/en/82,2026-12-05,2025-26,India grid 0.675 tCO2/MWh

@@ -14,6 +14,7 @@ A multi-agent system that reads company sustainability reports (BRSR), extracts 
 - Hybrid retrieval (semantic + BM25) with a small glossary; answers cite a quote and PDF page.
 - Conflict detection for electricity (unit conversion, hidden-draft warning) and location-based Scope 2. A conflict blocks the calculation.
 - Compliance rules separating not applicable, not material, missing disclosure, not found (needs check) and potential non-compliance.
+- Conflicts tab: a person chooses a value or requests evidence; name, reason and time are saved, and the blocked calculation then runs with the chosen value.
 - Streamlit dashboard: run workflow, agent monitor (status, latency, tokens), answers with human approval, calculations, report. Resume after a forced failure.
 
 ## Architecture
@@ -98,8 +99,8 @@ The extraction and unit rules were written while looking at UltraTech, so those 
 
 - The free Render instance (512 MB) ran out of memory during a workflow, so the live app shows a saved sample run. The full workflow was run locally.
 - The saved sample run predates the four web agents, so they show not_implemented in it.
-- Calculations cover location-based Scope 2 (CO2 only) on synthetic electricity data. Market-based Scope 2, Scope 1 and Scope 3 calculations are not built.
-- Conflict detection covers electricity only; it does not compare period, boundary or actual vs estimated, and there is no conflict review screen.
+- Calculations cover location-based Scope 2 and diesel Scope 1 (CO2 only), on synthetic data. Market-based Scope 2 and Scope 3 are not built.
+- Conflict detection covers electricity only (same facility and year, after unit conversion). It does not compare period, boundary or actual vs estimated.
 - Web search uses a free library and can be rate limited. Scraping respects robots.txt and rate limits but does not render JavaScript or read PDFs. Web evidence is stored but not yet used in answers.
 - The compliance engine has no framework configuration file yet.
 - Data is stored in CSV and JSON files. docs/schema.sql is the intended schema; the code does not use it yet.
