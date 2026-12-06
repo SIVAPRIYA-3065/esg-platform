@@ -1,0 +1,12 @@
+{
+ "company": "ambuja",
+ "rows": 30,
+ "value_correct": 30,
+ "year_correct": 30,
+ "unit_correct_before_fix": 27,
+ "extraction_accuracy_value": 1.0,
+ "extraction_accuracy_unit_before_fix": 0.9,
+ "checked_by": "AI comparison with pasted PDF text, pages 37-41; not manual",
+ "scope": "FY 2025-26 non-zero values on pages 37-41",
+ "note": "Figures include merged Sanghi and Penna; Scope 1 and 2 are CO2 only"
+}

@@ -5,5 +5,7 @@
  "filled": 16,
  "filled_with_quote_and_page": 16,
  "evidence_coverage": 1.0,
- "note": "baseline run before glossary change; expected values read by AI from the PDF; tuned on UltraTech; first 20 of the 300 questions only"
+ "note": "baseline run before glossary change; expected values read by AI from the PDF; tuned on UltraTech; first 20 of the 300 questions only",
+ "evidence_supports_correct_answer": 14,
+ "evidence_coverage_strict": 0.875
 }

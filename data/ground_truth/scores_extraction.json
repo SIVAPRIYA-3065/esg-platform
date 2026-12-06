@@ -1,0 +1,11 @@
+{
+ "company": "ultratech",
+ "rows": 50,
+ "value_correct": 50,
+ "year_correct": 50,
+ "unit_correct_before_fix": 49,
+ "extraction_accuracy_value": 1.0,
+ "extraction_accuracy_unit_before_fix": 0.98,
+ "checked_by": "AI comparison with the PDF; author spot-checked 10 rows",
+ "scope": "FY 2025-26 values on PDF pages 14, 15, 16, 18; 19 of 50 rows are zeros"
+}
