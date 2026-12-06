@@ -75,7 +75,7 @@ Shree Cement is held out and not yet used in any score.
 | Score | Result | Basis and limits |
 |---|---|---|
 | Classifier macro F1 | 0.77 both ways (keyword baseline 0.70 and 0.64) | Train one company, test the other; same sector; one labeller |
-| Extraction, UltraTech | values 50/50, units 49/50 | 50 random FY 2025-26 rows from PDF pages 14, 15, 16, 18; 19 are zeros; compared by an AI assistant; TODO author spot-check of 10 rows |
+| Extraction, UltraTech | values 50/50, units 49/50 | 50 random FY 2025-26 rows from PDF pages 14, 15, 16, 18; 19 are zeros; compared by an AI assistant; not independently verified by the author |
 | Extraction, Ambuja | values 30/30, units 27/30 | 30 non-zero rows, pages 37-41; compared by an AI assistant, not manual |
 | Auto-fill | 14/20 = 0.70 | First 20 of 300 questions, UltraTech only; answer key read by an AI assistant from the PDF |
 | Evidence coverage | 1.00 (quote and page present), 0.875 (evidence supports the correct answer) | Same 20 questions |
