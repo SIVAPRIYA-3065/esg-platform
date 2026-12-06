@@ -1,3 +1,4 @@
+import os
 import json, subprocess, sys, time, uuid
 from pathlib import Path
 from typing import TypedDict
@@ -40,6 +41,8 @@ def extraction(s):
     return {"records": "data/office_records.csv"}
 
 def mapping(s):
+    if os.getenv('LIGHT_MODE'):
+        return {}
     import joblib
     from fastembed import TextEmbedding
     df = pd.read_csv(s["records"], encoding="utf-8-sig")
@@ -133,6 +136,7 @@ if __name__ == "__main__":
         orchestrate(fail=[args[1]])
     else:
         orchestrate()
+
 
 
 
