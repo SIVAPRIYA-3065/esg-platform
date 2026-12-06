@@ -10,6 +10,14 @@ def tokens(text):
 
 class Retriever:
     def __init__(self, company, year="2025-26"):
+        saved = Path("data/index") / f"{company}.pkl"
+        if saved.exists():
+            import pickle
+            data = pickle.load(open(saved, "rb"))
+            self.chunks, self.vectors = data["chunks"], data["vectors"]
+            self.model = TextEmbedding("BAAI/bge-small-en-v1.5")
+            self.bm25 = BM25Okapi([tokens(c["text"]) for c in self.chunks])
+            return
         path = next(Path("data/raw", company).glob("*.pdf"))
         self.chunks = []
         for number, page in enumerate(pymupdf.open(path), start=1):
