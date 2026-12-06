@@ -1,0 +1,8 @@
+﻿file,reference,metric,facility,value,unit,year,confidence,note,esg_label
+data/synthetic/synthetic_energy.xlsx,Energy!C3,Electricity,Plant A,12500.0,MWh,2025-26,1.0,,E
+data/synthetic/synthetic_energy.xlsx,Energy!C4,Electricity,Plant B,8300.0,MWh,2025-26,1.0,,E
+data/synthetic/synthetic_energy.xlsx,Energy!C5,Electricity,Total,20800.0,MWh,2025-26,1.0,formula =SUM(C3:C4),E
+data/synthetic/synthetic_energy.xlsx,Old_Draft!C2,Electricity,Plant A,12900.0,MWh,2025-26,1.0,hidden sheet,E
+data/synthetic/synthetic_note.docx,table 1 row 2,Electricity,Plant A,12.5,GWh,2025-26,1.0,,E
+data/synthetic/synthetic_note.docx,table 1 row 3,Electricity,Plant B,8900.0,MWh,2025-26,1.0,,E
+data/synthetic/synthetic_invoice.pdf,page 1,Diesel,Plant A,4200.0,litres,2025-26,0.96,OCR,E
