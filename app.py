@@ -7,7 +7,8 @@ from more_agents import write_report
 
 st.set_page_config(page_title="ESG Intelligence", layout="wide")
 st.title("ESG Sustainability Intelligence Platform")
-RAW, RUNS = Path("data/raw"), Path("data/runs")
+RAW, RUNS, SAMPLES = Path("data/raw"), Path("data/runs"), Path("data/sample_runs")
+SAMPLES.mkdir(parents=True, exist_ok=True)
 RUNS.mkdir(parents=True, exist_ok=True)
 
 def run_agents(args, company):
@@ -33,15 +34,15 @@ with st.sidebar:
     fail = st.checkbox("Force verification to fail (recovery demo)")
     if st.button("Run workflow (uses LLM tokens)", disabled=not unlocked):
         run_agents(["--fail", "verification"] if fail else [], company)
-    runs = sorted((p for p in RUNS.iterdir() if p.is_dir()), key=lambda p: p.stat().st_mtime, reverse=True)
-    run = st.selectbox("Run", [p.name for p in runs])
+    runs = sorted((p for p in list(RUNS.iterdir()) + list(SAMPLES.iterdir()) if p.is_dir()), key=lambda p: p.stat().st_mtime, reverse=True)
+    run = st.selectbox("Run", [p.name for p in runs], format_func=lambda n: n + (" (saved sample)" if (SAMPLES / n).exists() else ""))
     if run and st.button("Resume this run", disabled=not unlocked):
         run_agents(["--resume", run], company)
 
 if not run:
     st.info("No runs yet.")
     st.stop()
-folder = RUNS / run
+folder = SAMPLES / run if (SAMPLES / run).exists() else RUNS / run
 monitor, answers, calcs, report = st.tabs(["Agent monitor", "Answers and approval", "Calculations and compliance", "Report"])
 
 with monitor:

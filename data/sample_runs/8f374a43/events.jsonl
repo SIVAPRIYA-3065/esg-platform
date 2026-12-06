@@ -1,0 +1,11 @@
+{"run_id": "8f374a43", "task_id": "e0e259b7", "agent": "planner", "status": "not_implemented", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796478941.8641896}
+{"run_id": "8f374a43", "task_id": "41b1647b", "agent": "research", "status": "not_implemented", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796478941.8720205}
+{"run_id": "8f374a43", "task_id": "0f7c93fa", "agent": "web_search", "status": "not_implemented", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796478941.8745942}
+{"run_id": "8f374a43", "task_id": "fc614a74", "agent": "web_scraping", "status": "not_implemented", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796478941.8767788}
+{"run_id": "8f374a43", "task_id": "ed83e723", "agent": "document_extraction", "status": "ok", "attempt": 1, "latency_ms": 5267, "tokens": 0, "cost": 0, "error": "", "time": 1796478947.145791}
+{"run_id": "8f374a43", "task_id": "2c61f5ec", "agent": "esg_mapping", "status": "ok", "attempt": 1, "latency_ms": 2927, "tokens": 0, "cost": 0, "error": "", "time": 1796478950.0755343}
+{"run_id": "8f374a43", "task_id": "2cab8d05", "agent": "rag", "status": "ok", "attempt": 1, "latency_ms": 119359, "tokens": 18051, "cost": 0, "error": "", "time": 1796479069.437217}
+{"run_id": "8f374a43", "task_id": "d5a79819", "agent": "verification", "status": "ok", "attempt": 1, "latency_ms": 13, "tokens": 0, "cost": 0, "error": "", "time": 1796479069.4530656}
+{"run_id": "8f374a43", "task_id": "76a7f74e", "agent": "calculation", "status": "ok", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796479069.455083}
+{"run_id": "8f374a43", "task_id": "f6232a2c", "agent": "compliance", "status": "ok", "attempt": 1, "latency_ms": 29, "tokens": 0, "cost": 0, "error": "", "time": 1796479069.4865108}
+{"run_id": "8f374a43", "task_id": "bd457230", "agent": "report_generation", "status": "ok", "attempt": 1, "latency_ms": 23, "tokens": 0, "cost": 0, "error": "", "time": 1796479069.51161}

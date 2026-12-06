@@ -1,0 +1,13 @@
+﻿question,status,answer,unit,pdf_page,quote,tokens,latency_ms,attempts,source_file,approval,approved_at,original_unit
+What were total Scope 1 greenhouse gas emissions?,drafted,"8,88,84,246",tCO2e,15,"Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 8,88,84,246 8,11,07,852 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1790,1735,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:30,Metric tonnes
+What were total Scope 2 greenhouse gas emissions?,drafted,"20,40,172",Metric tonnes CO2 equivalent,15,"Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 20,40,172 18,84,213.56 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1719,1777,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:31,
+What volume of water was withdrawn in total?,drafted,"3,15,29,832",kilolitres,15,"Total volume of water withdrawal (in kilolitres) (i + ii + iii + iv + v) 3,15,29,832 3,14,59,067",1991,1917,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:31,
+How much total energy was consumed?,drafted,"3,88,359.58",TJ,14,"Total energy consumed (A+B+C+D+E+F) (TJ) 3,88,359.58 3,57,164.77",1781,1404,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:31,
+What quantity of waste was generated overall?,drafted,"24,71,492.22",metric tonnes,16,"Total (A + B + C + D + E + F + G + H) 24,71,492.22 29,23,264",1388,1165,2,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:31,
+How many workers lost their lives at work?,drafted,3,workers,11,Workers • 3 Fatality • 6 Fatality,1301,1601,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:32,
+How many women sit on the Board of Directors?,drafted,3,people,3,Board of Directors 10 3 30,1486,1093,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:32,
+How many sexual harassment complaints were filed?,drafted,20,complaints,14,"Complaints reported under Sexual Harassment on of Women at Workplace (Prevention, 20 6",1662,1972,2,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:32,
+How many data breaches occurred?,drafted,Nil,instances,21,Number of instances of data breaches along-with impact - Nil,1188,1087,1,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:32,
+What percentage of inputs were sourced sustainably?,drafted,36,%,7,"b. If yes, what percentage of inputs were sourced sustainably? 36%",1213,1273,2,ultratech_brsr_fy2025-26.pdf,approved,2026-12-05 19:33,
+What was the company's internal carbon price per tonne?,missing,,,,,1405,1437,1,ultratech_brsr_fy2025-26.pdf,pending,,
+How many hectares of mangroves did the company restore?,missing,,,,,1127,1079,2,ultratech_brsr_fy2025-26.pdf,pending,,
