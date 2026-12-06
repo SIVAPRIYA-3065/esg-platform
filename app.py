@@ -43,7 +43,7 @@ if not run:
     st.info("No runs yet.")
     st.stop()
 folder = SAMPLES / run if (SAMPLES / run).exists() else RUNS / run
-monitor, answers, calcs, report = st.tabs(["Agent monitor", "Answers and approval", "Calculations and compliance", "Report"])
+monitor, answers, calcs, conflict_tab, report = st.tabs(["Agent monitor", "Answers and approval", "Calculations and compliance", "Conflicts", "Report"])
 
 with monitor:
     path = folder / "events.jsonl"
@@ -89,6 +89,38 @@ with calcs:
         st.dataframe(pd.DataFrame(data["calculations"]), hide_index=True)
         st.subheader("Compliance findings")
         st.dataframe(pd.DataFrame(data["findings"]), hide_index=True)
+
+with conflict_tab:
+    import conflicts as cf
+    base = str(folder.parent)
+    items = cf.load(run, base)
+    if not items:
+        st.write("No conflicts recorded for this run.")
+    for c in items:
+        cid = c["conflict_id"]
+        st.subheader(f"{c['facility']} {c['year']}: {c['status']}")
+        st.write("Conflicting values (MWh):", c["values_mwh"])
+        st.write("Sources:", c["sources"])
+        if c["status"] != "open":
+            st.write(f"Decision by {c['resolved_by']} at {c['resolved_at']}: {c['resolution']}. Reason: {c['reason']}")
+            continue
+        who = st.text_input("Your name", key="who_" + cid)
+        why = st.text_input("Reason for your decision", key="why_" + cid)
+        pick = st.selectbox("Value to use", c["values_mwh"], key="pick_" + cid)
+        ready = bool(who.strip() and why.strip() and unlocked)
+        a, b = st.columns(2)
+        choice = "choose" if a.button("Use this value", disabled=not ready, key="a_" + cid) else "evidence" if b.button("Request evidence", disabled=not ready, key="b_" + cid) else None
+        if choice:
+            cf.resolve(run, cid, choice, float(pick), who.strip(), why.strip(), base)
+            ri = folder / "report_input.json"
+            if (RUNS / run).exists() and (folder / "checks.json").exists() and ri.exists():
+                checks = json.loads((folder / "checks.json").read_text())
+                data = json.loads(ri.read_text())
+                keep = [x for x in data["calculations"] if "Scope 1" in str(x.get("facility", ""))]
+                data["calculations"] = cf.calculate_after_decisions(checks, run, base) + keep
+                ri.write_text(json.dumps(data))
+                write_report(run)
+            st.rerun()
 
 with report:
     path = folder / "report.md"

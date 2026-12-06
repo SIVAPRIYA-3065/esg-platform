@@ -8,6 +8,8 @@ from langgraph.checkpoint.sqlite import SqliteSaver
 
 sys.path.insert(0, "backend")
 from verify_calc import check_electricity, scope2_location
+from conflicts import calculate_after_decisions
+from calc2 import conflict_records, scope1_fuel
 from more_agents import rag, compliance, report_generation
 from web_agents import planner as plan_agent, research, web_search, web_scraping
 from web_agents import planner as plan_agent, research, web_search, web_scraping
@@ -54,10 +56,22 @@ def mapping(s):
     return {"records": out}
 
 def verification(s):
-    return {"checks": check_electricity(pd.read_csv(s["records"], encoding="utf-8-sig"))}
+    checks = check_electricity(pd.read_csv(s["records"], encoding="utf-8-sig"))
+    folder = Path(f"data/runs/{s['run_id']}")
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "checks.json").write_text(json.dumps(checks))
+    if not (folder / "conflicts.json").exists():
+        (folder / "conflicts.json").write_text(json.dumps(conflict_records(checks, s["run_id"])))
+    return {"checks": checks}
 
 def calculation(s):
-    return {"calculations": [dict(facility=c["facility"], **scope2_location(c)) for c in s["checks"]]}
+    out = calculate_after_decisions(s["checks"], s["run_id"])
+    office = pd.read_csv("data/office_records.csv", encoding="utf-8-sig")
+    for _, r in office[office.metric == "Diesel"].iterrows():
+        res = scope1_fuel("diesel", float(r["value"]))
+        res["facility"] = f"{r['facility']} (Scope 1 diesel)"
+        out.append(res)
+    return {"calculations": out}
 
 # name: (function or None, inputs, outputs, tools)
 REGISTRY = {
@@ -125,7 +139,8 @@ def orchestrate(run_id=None, resume=False, fail=()):
             final = build(saver).invoke(None if resume else {"run_id": run_id}, config)
             print("Run", run_id, "finished")
             print(json.dumps(final.get("calculations"), indent=1))
-        except Exception:
+        except Exception as e:
+            print("ERROR:", type(e).__name__, str(e)[:300])
             print(f"Run {run_id} stopped. Resume with: python backend\\agents.py --resume {run_id}")
 
 if __name__ == "__main__":

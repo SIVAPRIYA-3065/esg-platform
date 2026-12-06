@@ -46,7 +46,7 @@ def write_report(run_id):
     lines += [f"- {f['question']} : {f['finding']}" for f in data["findings"]]
     lines += ["", "## SYNTHETIC TEST DATA (fictional company, not " + company + ")", "", "Location-based Scope 2, CO2 only:", ""]
     for c in data["calculations"]:
-        detail = f"{c['tco2']} tCO2 ({c['factor_source']})" if c["status"] == "calculated" else f"blocked: {c['reason']}"
+        detail = (f"{c['tco2']} tCO2 ({c['factor_source']})" + (f"; {c['note']}" if c.get("note") else "")) if c["status"] == "calculated" else f"blocked: {c['reason']}"
         lines.append(f"- {c['facility']}: {detail}")
     (folder / "report.md").write_text("\n".join(lines), encoding="utf-8")
     return str(folder / "report.md")
