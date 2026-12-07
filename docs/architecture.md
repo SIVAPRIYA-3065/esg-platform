@@ -1,6 +1,6 @@
 ﻿# Architecture
 
-~~~mermaid
+```mermaid
 flowchart TD
     U[User: dashboard] --> O[Orchestrator: LangGraph, retries, event log, checkpoints]
     O --> P[Planner]
@@ -16,6 +16,6 @@ flowchart TD
     CO --> RG[Report Generation: approved answers only]
     RAG --> H{{Human approval}}
     H --> RG
-~~~
+```
 
 Agents pass file paths and small records through shared state. Every attempt is logged with status, latency and tokens. A failed run resumes from the last checkpoint.
