@@ -1,0 +1,21 @@
+﻿question,status,answer,unit,pdf_page,quote,tokens,latency_ms,attempts
+What was the total Scope 1 emissions in FY 2025-26?,drafted,"8,88,84,246",Metric tonnes,15,"Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 8,88,84,246 8,11,07,852",1472,870,1
+"For 2025-26, please report the direct greenhouse gas output.",drafted,"8,88,84,246",Metric tonnes,15,"Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 8,88,84,246 8,11,07,852",1526,1130,1
+What was the total Scope 2 emissions in FY 2025-26?,drafted,"20,40,172",Metric tonnes,15,"Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 20,40,172 18,84,213.56 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1485,1137,1
+"For 2025-26, please report the emissions from bought energy.",drafted,"20,40,172",Metric tonnes CO2 equivalent,15,"Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 20,40,172 18,84,213.56 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1385,1135,1
+What was the total Scope 3 emissions in FY 2025-26?,drafted,"1,28,31,001.90",Metric tonnes CO2 equivalent,18,"Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 1,28,31,001.90 1,27,11,286.88 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1511,1154,1
+"For 2025-26, please report the value chain emissions.",drafted,"1,28,31,001.90",Metric tonnes CO2 equivalent,18,"Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, Metric tonnes of 1,28,31,001.90 1,27,11,286.88 HFCs, PFCs, SF6, NF3, if available) CO2 equivalent",1254,1219,1
+What was the Scope 1 and 2 intensity per rupee of turnover in FY 2025-26?,drafted,0.103,Kg CO2/H,15,Total Scope 1 and Scope 2 emission intensity per rupee of turnover Kg CO2/H 0.103 0.109,1574,1253,2
+"For 2025-26, please report the direct and energy emissions per rupee earned.",needs_review,Direct emissions per rupee earned: 2.09 kg CO2/USD; Energy intensity per rupee earned: 438.77 kJ/rupee,kg CO2/USD and kJ/rupee,15,Total Scope 1 and Scope 2 emission intensity per rupee of turnover kg CO2/USD 2.09 2.257 ... Energy intensity per rupee of turnover 438.77 470.23 (Total energy consumed / Revenue from operations),1660,1383,1
+What was the Scope 1 and 2 intensity per physical output in FY 2025-26?,drafted,590.77,kg CO2/tonne,15,Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne 590.77 609.08 of cementitious material,1373,1094,2
+"For 2025-26, please report the carbon per unit of product.",missing,,,,,1326,822,1
+What was the renewable electricity consumption in FY 2025-26?,drafted,"7,123.63",TJ,14,"From renewable sources (TJ) Total electricity consumption (A) 7,123.63 4,075.20",1642,1110,2
+"For 2025-26, please report the green power used.",missing,,,,,1350,718,1
+What was the renewable fuel consumption in FY 2025-26?,missing,,,,,1399,833,2
+"For 2025-26, please report the non-fossil fuel energy used.",drafted,"13,162.63",TJ,14,"Total energy consumed from renewable sources (A+B+C) 13,162.63 9,568.20",1481,1007,1
+What was the total renewable energy consumed in FY 2025-26?,drafted,"13,162.63",TJ,14,"Total energy consumed from renewable sources (A+B+C) 13,162.63 9,568.20",1520,1490,2
+"For 2025-26, please report the all energy from renewable sources.",drafted,"13,162.63",TJ,14,"Total energy consumed from renewable sources (A+B+C) 13,162.63 9,568.20",1514,1420,1
+What was the non-renewable electricity consumption in FY 2025-26?,drafted,"10,953.95",TJ,14,"From non-renewable sources (TJ) Total electricity consumption (D) 10,953.95 9,894.06",1652,1353,2
+"For 2025-26, please report the conventional power used.",missing,,,,,1381,1277,2
+What was the non-renewable fuel consumption in FY 2025-26?,drafted,"3,64,243",TJ,14,"Total fuel consumption (E) 3,64,243 3,37,702.51",1493,1315,1
+"For 2025-26, please report the fossil fuel energy used.",drafted,"6,039",,14,"Total fuel consumption (B) 6,039 5,493",1305,1120,1
