@@ -1,0 +1,14 @@
+{"run_id": "4b0e7ffa", "task_id": "e7a2a043", "agent": "planner", "status": "ok", "attempt": 1, "latency_ms": 2029, "tokens": 391, "cost": 0, "error": "", "time": 1796648174.7337296}
+{"run_id": "4b0e7ffa", "task_id": "355ec034", "agent": "research", "status": "ok", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796648174.7388213}
+{"run_id": "4b0e7ffa", "task_id": "8c7c5795", "agent": "web_search", "status": "ok", "attempt": 1, "latency_ms": 15003, "tokens": 0, "cost": 0, "error": "", "time": 1796648189.7476788}
+{"run_id": "4b0e7ffa", "task_id": "18c8b64e", "agent": "web_scraping", "status": "ok", "attempt": 1, "latency_ms": 14535, "tokens": 0, "cost": 0, "error": "", "time": 1796648204.2855272}
+{"run_id": "4b0e7ffa", "task_id": "a9703f2e", "agent": "document_extraction", "status": "ok", "attempt": 1, "latency_ms": 5855, "tokens": 0, "cost": 0, "error": "", "time": 1796648210.1422386}
+{"run_id": "4b0e7ffa", "task_id": "8dbad502", "agent": "esg_mapping", "status": "ok", "attempt": 1, "latency_ms": 8062, "tokens": 0, "cost": 0, "error": "", "time": 1796648218.205913}
+{"run_id": "4b0e7ffa", "task_id": "7ab351cc", "agent": "rag", "status": "ok", "attempt": 1, "latency_ms": 96685, "tokens": 18421, "cost": 0, "error": "", "time": 1796648314.8925073}
+{"run_id": "4b0e7ffa", "task_id": "fe1ce8c6", "agent": "verification", "status": "failed", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "forced failure for testing", "time": 1796648314.89404}
+{"run_id": "4b0e7ffa", "task_id": "95268ab6", "agent": "verification", "status": "failed", "attempt": 2, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "forced failure for testing", "time": 1796648315.8956194}
+{"run_id": "4b0e7ffa", "task_id": "62449c09", "agent": "verification", "status": "failed", "attempt": 3, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "forced failure for testing", "time": 1796648317.898453}
+{"run_id": "4b0e7ffa", "task_id": "481b0e32", "agent": "verification", "status": "ok", "attempt": 1, "latency_ms": 96, "tokens": 0, "cost": 0, "error": "", "time": 1796648380.534329}
+{"run_id": "4b0e7ffa", "task_id": "ce3c245a", "agent": "calculation", "status": "ok", "attempt": 1, "latency_ms": 11, "tokens": 0, "cost": 0, "error": "", "time": 1796648380.5479574}
+{"run_id": "4b0e7ffa", "task_id": "2e4ad346", "agent": "compliance", "status": "ok", "attempt": 1, "latency_ms": 7, "tokens": 0, "cost": 0, "error": "", "time": 1796648380.5565352}
+{"run_id": "4b0e7ffa", "task_id": "bf6fee5b", "agent": "report_generation", "status": "ok", "attempt": 1, "latency_ms": 16, "tokens": 0, "cost": 0, "error": "", "time": 1796648380.5737798}
