@@ -79,7 +79,7 @@ Shree Cement is held out and not yet used in any score.
 | Extraction, Ambuja | values 30/30, units 27/30 | 30 non-zero rows, pages 37-41; compared by an AI assistant, not manual |
 | Auto-fill | 14/20 = 0.70 | First 20 of 300 questions, UltraTech only; answer key read by an AI assistant from the PDF |
 | Evidence coverage | 1.00 (quote and page present), 0.875 (evidence supports the correct answer) | Same 20 questions |
-| Validation pass rate | 10/10 rule tests | Author-written tests of the rules, not general robustness |
+| Validation pass rate | 17/17 rule tests | Author-written tests of the rules, not general robustness |
 
 The extraction and unit rules were written while looking at UltraTech, so those scores are optimistic. The glossary was tuned on failed UltraTech questions and its effect on auto-fill has not been re-measured.
 
