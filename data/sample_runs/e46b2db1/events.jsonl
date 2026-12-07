@@ -1,0 +1,11 @@
+{"run_id": "e46b2db1", "task_id": "fd91dd66", "agent": "planner", "status": "ok", "attempt": 1, "latency_ms": 1779, "tokens": 380, "cost": 0, "error": "", "time": 1796574263.100381}
+{"run_id": "e46b2db1", "task_id": "b8fe73d2", "agent": "research", "status": "ok", "attempt": 1, "latency_ms": 0, "tokens": 0, "cost": 0, "error": "", "time": 1796574263.105038}
+{"run_id": "e46b2db1", "task_id": "b7758c93", "agent": "web_search", "status": "ok", "attempt": 1, "latency_ms": 38176, "tokens": 0, "cost": 0, "error": "", "time": 1796574301.2854724}
+{"run_id": "e46b2db1", "task_id": "d917e000", "agent": "web_scraping", "status": "ok", "attempt": 1, "latency_ms": 17214, "tokens": 0, "cost": 0, "error": "", "time": 1796574318.5106876}
+{"run_id": "e46b2db1", "task_id": "eacab4d9", "agent": "document_extraction", "status": "ok", "attempt": 1, "latency_ms": 8187, "tokens": 0, "cost": 0, "error": "", "time": 1796574326.7047002}
+{"run_id": "e46b2db1", "task_id": "7c727d29", "agent": "esg_mapping", "status": "ok", "attempt": 1, "latency_ms": 15372, "tokens": 0, "cost": 0, "error": "", "time": 1796574342.0788708}
+{"run_id": "e46b2db1", "task_id": "dbcc5f12", "agent": "rag", "status": "ok", "attempt": 1, "latency_ms": 83835, "tokens": 18202, "cost": 0, "error": "", "time": 1796574425.9162276}
+{"run_id": "e46b2db1", "task_id": "966100c1", "agent": "verification", "status": "ok", "attempt": 1, "latency_ms": 31, "tokens": 0, "cost": 0, "error": "", "time": 1796574425.9494603}
+{"run_id": "e46b2db1", "task_id": "06ddd525", "agent": "calculation", "status": "ok", "attempt": 1, "latency_ms": 23, "tokens": 0, "cost": 0, "error": "", "time": 1796574425.974285}
+{"run_id": "e46b2db1", "task_id": "a2ea9e92", "agent": "compliance", "status": "ok", "attempt": 1, "latency_ms": 34, "tokens": 0, "cost": 0, "error": "", "time": 1796574426.0098813}
+{"run_id": "e46b2db1", "task_id": "ba7e9041", "agent": "report_generation", "status": "ok", "attempt": 1, "latency_ms": 25, "tokens": 0, "cost": 0, "error": "", "time": 1796574426.0363817}
